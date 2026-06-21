@@ -1,0 +1,4 @@
+.env
+data/
+embeddings/
+__pycache__/
